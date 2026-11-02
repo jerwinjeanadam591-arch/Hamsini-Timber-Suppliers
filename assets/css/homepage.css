@@ -165,7 +165,7 @@ select:focus-visible {
     height: min(760px, calc(100vh - 112px));
     background-image:
         linear-gradient(90deg, rgba(13, 25, 20, 0.88) 0%, rgba(13, 25, 20, 0.68) 48%, rgba(13, 25, 20, 0.2) 100%),
-        url(../../images/optimized/20261003_144921.jpg.webp);
+        url(../../images/optimized/timber-stacks-yard.webp);
     background-position: center 54%;
 }
 
@@ -876,7 +876,9 @@ a.address-number:hover {
 }
 
 .home-values {
-    background: #fff;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.68), rgba(255, 255, 255, 0.68)),
+        url("../../images/optimized/timber-loaded-truck-road.webp") center 48% / cover no-repeat;
 }
 
 .home-values .section-title {
@@ -908,7 +910,7 @@ a.address-number:hover {
     overflow: hidden;
     background:
         linear-gradient(90deg, rgba(13, 25, 20, 0.88) 0%, rgba(13, 25, 20, 0.74) 48%, rgba(13, 25, 20, 0.64) 100%),
-        url("../../images/optimized/20261003_144938.jpg (2).webp") center / cover no-repeat;
+        url("../../images/optimized/timber-yard-stacks-wide.webp") center / cover no-repeat;
 }
 
 .faqs-area > .container {
@@ -1350,7 +1352,7 @@ a.address-number:hover {
         padding: 76px 0;
         background-image:
             linear-gradient(90deg, rgba(13, 25, 20, 0.84), rgba(13, 25, 20, 0.56)),
-            url(../../images/optimized/20261003_144921.jpg.webp);
+            url(../../images/optimized/timber-stacks-yard.webp);
         background-position: 57% center;
     }
 
