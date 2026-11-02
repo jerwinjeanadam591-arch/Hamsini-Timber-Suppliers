@@ -1858,6 +1858,29 @@ a.address-number:hover {
     content: "";
 }
 
+.home-hero-slide--office .home-hero-office-photo {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    right: 6%;
+    width: min(42%, 580px);
+    max-height: 76%;
+    aspect-ratio: 4 / 3;
+    border: 8px solid rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    object-fit: cover;
+    transform: translateY(-50%);
+}
+
+.home-hero-slide--office .home-hero-content {
+    z-index: 2;
+}
+
+.home-hero-slide--office .slider-content {
+    max-width: 48%;
+}
+
 .home-hero-image {
     position: absolute;
     inset: 0;
@@ -2262,6 +2285,14 @@ a.address-number:hover {
 
     .home-hero-slide::after {
         background: linear-gradient(90deg, rgba(13, 25, 20, 0.9), rgba(13, 25, 20, 0.58));
+    }
+
+    .home-hero-slide--office .home-hero-office-photo {
+        display: none;
+    }
+
+    .home-hero-slide--office .slider-content {
+        max-width: 590px;
     }
 
     .home-hero-slide .slider-content {
