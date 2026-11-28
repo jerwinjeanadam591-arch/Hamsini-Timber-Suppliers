@@ -112,7 +112,7 @@
     });
 
     document.querySelectorAll('.footer-info a[href="#"]').forEach(function (link) {
-        link.href = 'https://www.google.com/maps/search/?api=1&query=Mbezi+Luis+Magari+Saba+Street+Dar+es+Salaam';
+        link.href = 'https://maps.app.goo.gl/5cV4BxLectmMY98a7';
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
     });
