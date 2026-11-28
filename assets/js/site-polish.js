@@ -1,6 +1,38 @@
 (function () {
     'use strict';
 
+    if (!document.querySelector('.site-skip-link')) {
+        var skipLink = document.createElement('a');
+        skipLink.className = 'site-skip-link';
+        skipLink.href = '#main-content';
+        skipLink.textContent = 'Skip to main content';
+        document.body.insertBefore(skipLink, document.body.firstChild);
+    }
+
+    var main = document.querySelector('main');
+    if (!main) {
+        var hero = document.querySelector('.slider-area, .breadcumb-area');
+        if (hero) {
+            hero.setAttribute('id', 'main-content');
+        }
+    } else {
+        main.setAttribute('id', 'main-content');
+    }
+
+    var currentPage = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.Indastre_menu a[href]').forEach(function (link) {
+        var href = link.getAttribute('href');
+        if (href === currentPage || (!href.includes('.') && currentPage === 'index.html')) {
+            link.setAttribute('aria-current', 'page');
+        }
+    });
+
+    document.querySelectorAll('img:not([loading])').forEach(function (image) {
+        if (!image.closest('.header-top-section, #sticky-header, .footer-logo')) {
+            image.loading = 'lazy';
+        }
+    });
+
     var logoSource = 'images/Hamsini Timber Supply Logo.png';
     var logoAlt = 'Hamsini Timber Supply';
 
@@ -68,6 +100,15 @@
         link.href = 'contact.html';
         link.textContent = 'Request a Quote';
         element.replaceWith(link);
+    });
+
+    document.querySelectorAll('.case-study-single-box .case-study-title.style2').forEach(function (title) {
+        if (!title.querySelector('.portfolio-availability')) {
+            var availability = document.createElement('span');
+            availability.className = 'portfolio-availability';
+            availability.textContent = 'Availability on request';
+            title.appendChild(availability);
+        }
     });
 
     document.querySelectorAll('.footer-info a[href="#"]').forEach(function (link) {

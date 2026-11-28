@@ -15,11 +15,14 @@
         }
 
         if (link.href.indexOf('tel:') === 0) {
-            track('phone_click', { location: link.closest('header, footer, section')?.className || 'site' });
+            var phoneLocation = link.closest('header, footer, section');
+            track('phone_click', { location: phoneLocation ? phoneLocation.className : 'site' });
         } else if (link.href.indexOf('wa.me') !== -1) {
-            track('whatsapp_click', { location: link.closest('header, footer, section')?.className || 'site' });
+            var whatsappLocation = link.closest('header, footer, section');
+            track('whatsapp_click', { location: whatsappLocation ? whatsappLocation.className : 'site' });
         } else if (link.href.indexOf('contact.html') !== -1) {
-            track('quote_cta_click', { location: link.closest('header, footer, section')?.className || 'site' });
+            var quoteLocation = link.closest('header, footer, section');
+            track('quote_cta_click', { location: quoteLocation ? quoteLocation.className : 'site' });
         }
     });
 
@@ -27,7 +30,8 @@
 
     if (form) {
         form.addEventListener('submit', function () {
-            track('quote_form_submit', { material: form.elements.material?.value || 'unspecified' });
+            var material = form.elements.material ? form.elements.material.value : 'unspecified';
+            track('quote_form_submit', { material: material });
         });
     }
 })();

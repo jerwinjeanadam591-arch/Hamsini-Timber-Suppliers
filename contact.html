@@ -46,6 +46,7 @@
 	<link rel="stylesheet" href="assets/css/responsive.css" type="text/css" media="all">
 	<link rel="stylesheet" href="assets/css/site.css?v=5" type="text/css" media="all">
 	<link rel="stylesheet" href="assets/css/footer-parity.css?v=6" type="text/css" media="all">
+	<link rel="stylesheet" href="assets/css/professional.css?v=1" type="text/css" media="all">
 
 	<!-- modernizr js -->
 	<script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
@@ -288,22 +289,26 @@
 							<div class="row">
 								<div class="col-lg-6">
 									<div class="form_box">
-										<input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+										<label for="quote-name" class="site-form-label">Your name <span aria-hidden="true">*</span></label>
+										<input id="quote-name" type="text" name="name" placeholder="Full name" aria-label="Full name" autocomplete="name" required>
 									</div>
 								</div>
 								<div class="col-lg-6">
 									<div class="form_box">
-										<input type="email" name="email" placeholder="Email Address (optional)" aria-label="Email Address (optional)" autocomplete="email">
+										<label for="quote-email" class="site-form-label">Email address</label>
+										<input id="quote-email" type="email" name="email" placeholder="Email address (optional)" aria-label="Email Address (optional)" autocomplete="email">
 									</div>
 								</div>
 								<div class="col-lg-6">
 									<div class="form_box">
-										<input type="tel" name="phone" placeholder="Phone / WhatsApp number (optional)" aria-label="Phone or WhatsApp number (optional)" autocomplete="tel">
+										<label for="quote-phone" class="site-form-label">Phone / WhatsApp <span aria-hidden="true">*</span></label>
+										<input id="quote-phone" type="tel" name="phone" placeholder="+255..." aria-label="Phone or WhatsApp number" autocomplete="tel" required>
 									</div>
 								</div>
 								<div class="col-lg-6">
 									<div class="form_box">
-										<select name="material" aria-label="Material required" required>
+										<label for="quote-material" class="site-form-label">Material required <span aria-hidden="true">*</span></label>
+										<select id="quote-material" name="material" aria-label="Material required" required>
 											<option value="">Material required</option>
 											<option>Treated timber</option>
 											<option>Untreated timber</option>
@@ -313,15 +318,34 @@
 										</select>
 									</div>
 								</div>
-								<div class="col-lg-12">
+								<div class="col-lg-4">
 									<div class="form_box">
-										<input type="text" name="subject" placeholder="Sizes, quantities or project name" aria-label="Sizes, quantities or project name">
+										<label for="quote-dimensions" class="site-form-label">Dimensions</label>
+										<input id="quote-dimensions" type="text" name="dimensions" placeholder="Length, width or thickness">
 									</div>
 								</div>
-
+								<div class="col-lg-4">
+									<div class="form_box">
+										<label for="quote-quantity" class="site-form-label">Quantity <span aria-hidden="true">*</span></label>
+										<input id="quote-quantity" type="text" name="quantity" placeholder="Pieces or estimated volume" required>
+									</div>
+								</div>
+								<div class="col-lg-4">
+									<div class="form_box">
+										<label for="quote-destination" class="site-form-label">Delivery destination <span aria-hidden="true">*</span></label>
+										<input id="quote-destination" type="text" name="destination" placeholder="Area or full address" autocomplete="street-address" required>
+									</div>
+								</div>
 								<div class="col-lg-12">
 									<div class="form_box">
-										<textarea name="message" id="message" rows="4" placeholder="Tell us what you need, quantities, and delivery destination" aria-label="Your message" required></textarea>
+										<label for="quote-project" class="site-form-label">Project or preferred timing</label>
+										<input id="quote-project" type="text" name="subject" placeholder="Project name, deadline or needed date">
+									</div>
+								</div>
+								<div class="col-lg-12">
+									<div class="form_box">
+										<label for="message" class="site-form-label">Project details <span aria-hidden="true">*</span></label>
+										<textarea name="message" id="message" rows="4" placeholder="Describe the build, timber condition, quantity and any special requirements" aria-label="Project details" required></textarea>
 									</div>
 									<div class="contact-form-actions">
 										<button class="btn" type="submit"><i class="fas fa-envelope" aria-hidden="true"></i> Send by Email</button>

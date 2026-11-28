@@ -22,6 +22,9 @@
                 'Email: ' + (data.get('email') || 'Not provided'),
                 'Phone / WhatsApp: ' + (data.get('phone') || 'Not provided'),
                 'Material: ' + (data.get('material') || 'Not specified'),
+                'Dimensions: ' + (data.get('dimensions') || 'Not provided'),
+                'Quantity: ' + (data.get('quantity') || 'Not provided'),
+                'Destination: ' + (data.get('destination') || 'Not provided'),
                 'Project / sizes: ' + (data.get('subject') || 'Not provided'),
                 'Details: ' + data.get('message')
             ].join('\n');
