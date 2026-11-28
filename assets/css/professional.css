@@ -432,6 +432,16 @@ body {
     color: rgba(255, 255, 255, 0.58);
 }
 
+.footer-bottom-content-copy .developer-credit {
+    color: rgba(255, 255, 255, 0.82);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.footer-bottom-content-copy .developer-credit:hover {
+    color: #fff;
+}
+
 .breadcumb-area,
 .breatcome-area {
     background-position: center;
