@@ -139,14 +139,4 @@
         link.rel = 'noopener noreferrer';
     });
 
-    if (!document.querySelector('.site-mobile-actions')) {
-        var actions = document.createElement('div');
-        actions.className = 'site-mobile-actions';
-        actions.setAttribute('aria-label', 'Quick contact actions');
-        actions.innerHTML =
-            '<a href="tel:255719536091"><i class="fas fa-phone-alt" aria-hidden="true"></i><span>Call</span></a>' +
-            '<a href="' + whatsappUrl + '" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a>' +
-            '<a class="is-primary" href="contact.html"><i class="fas fa-file-invoice" aria-hidden="true"></i><span>Get a Quote</span></a>';
-        document.body.appendChild(actions);
-    }
 })();

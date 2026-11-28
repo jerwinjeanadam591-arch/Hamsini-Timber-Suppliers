@@ -32,6 +32,16 @@ body {
     overflow-x: hidden;
 }
 
+.site-mobile-actions {
+    display: none !important;
+}
+
+@media (max-width: 767.98px) {
+    body {
+        padding-bottom: 0 !important;
+    }
+}
+
 .header-top-section {
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
