@@ -190,6 +190,173 @@ body {
     border-radius: 10px;
 }
 
+.home-material-planner {
+    padding: 82px 0;
+    background: #fff;
+}
+
+.home-material-planner-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.62fr);
+    align-items: end;
+    gap: 48px;
+    margin-bottom: 32px;
+}
+
+.home-material-planner-heading h2 {
+    max-width: 700px;
+    margin: 8px 0 0;
+    color: var(--pro-ink);
+    font-size: clamp(30px, 3.6vw, 44px);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+}
+
+.home-material-planner-heading > p {
+    margin: 0 0 4px;
+    color: #64716b;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.home-material-planner-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.home-material-planner-card {
+    display: flex;
+    gap: 17px;
+    min-height: 230px;
+    padding: 25px 22px;
+    border: 1px solid var(--pro-line);
+    border-radius: 8px;
+    background: #fafbf8;
+}
+
+.home-material-planner-number {
+    display: inline-grid;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f9eee8;
+    color: var(--pro-accent);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.home-material-planner-card h3 {
+    margin: 2px 0 10px;
+    color: var(--pro-ink);
+    font-size: 19px;
+    line-height: 1.3;
+}
+
+.home-material-planner-card p {
+    margin: 0 0 12px;
+    color: #52615a;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.home-material-planner-card small {
+    display: block;
+    color: #758078;
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.home-material-planner-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 24px;
+    padding: 18px 20px;
+    border-radius: 7px;
+    background: #f5f4ef;
+}
+
+.home-material-planner-foot p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+    color: #59665f;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.home-material-planner-foot p i {
+    margin-top: 3px;
+    color: var(--pro-accent);
+}
+
+.home-material-planner-foot a {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 9px;
+    color: var(--pro-green);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.home-faq-list {
+    display: grid;
+    gap: 10px;
+}
+
+.home-faq-list details {
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 7px;
+    background: #fff;
+}
+
+.home-faq-list summary {
+    position: relative;
+    padding: 17px 52px 17px 20px;
+    color: var(--pro-ink);
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.45;
+    list-style: none;
+}
+
+.home-faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.home-faq-list summary::after {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    color: var(--pro-accent);
+    content: "+";
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1;
+    transform: translateY(-50%);
+}
+
+.home-faq-list details[open] summary::after {
+    content: "\2212";
+}
+
+.home-faq-list details p {
+    margin: 0;
+    padding: 0 20px 19px;
+    color: #52615a;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
 .services-area,
 .projects-area,
 .home-process,
@@ -451,6 +618,15 @@ a[class*="-btn"] {
         grid-template-columns: 1fr;
     }
 
+    .home-material-planner-heading {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .home-material-planner-grid {
+        grid-template-columns: 1fr;
+    }
+
     .home-products-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -549,6 +725,7 @@ a[class*="-btn"] {
     }
 
     .home-order-guide,
+    .home-material-planner,
     .services-area,
     .projects-area,
     .home-process,
@@ -562,6 +739,22 @@ a[class*="-btn"] {
 
     .home-order-guide-grid {
         gap: 28px;
+    }
+
+    .home-material-planner {
+        padding: 58px 0;
+    }
+
+    .home-material-planner-card {
+        min-height: 0;
+        padding: 20px 17px;
+    }
+
+    .home-material-planner-foot {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+        padding: 16px;
     }
 
     .home-order-guide-copy h2 {
